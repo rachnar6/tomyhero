@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>To My Hero</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="hearts">
+<span style="left:5%">❤️</span>
+<span style="left:15%">💗</span>
+<span style="left:30%">❤️</span>
+<span style="left:45%">💖</span>
+<span style="left:60%">❤️</span>
+<span style="left:75%">💗</span>
+<span style="left:90%">❤️</span>
+</div>
+
+<div class="hero">
+<h1>To My Hero ❤️</h1>
+<p>For the man who never stopped showing up.</p>
+<button onclick="start()">Start</button>
+</div>
+
+<div id="content" class="hidden">
+
+<div id="firstReveal">
+<img src="photos/photo1.jpg">
+
+<p style="font-size:18px;margin-top:15px;">
+My first hero. My forever guide. ❤️
+</p>
+
+<br>
+<button onclick="showMemories()">See Our Memories 💕</button>
+</div>
+
+<section id="slideshowSection" style="display:none;flex-direction:column;">
+
+<div class="photoFrame">
+  <img id="slideImage" src="">
+</div>
+<p class="photoQuote" id="photoQuote"></p>
+
+<p id="photoQuote" style="margin-top:15px;font-size:17px;color:#555;"></p>
+
+<button onclick="nextPhoto()" style="margin-top:20px;">Next ➡️</button>
+
+</section>
+
+<button onclick="openVideo()" style="margin-top:30px;">Watch Video 🎥</button>
+
+<div id="videoModal" style="display:none;">
+<div id="videoBox">
+
+<span onclick="closeVideo()" style="float:right;font-size:25px;cursor:pointer;">❌</span>
+
+<video id="memoryVideo" controls>
+<source src="videos/video1.mp4" type="video/mp4">
+</video>
+
+</div>
+</div>
+
+
+
+<section>
+<h2>A Letter From Me</h2>
+<p>
+I don’t always say it,<br>
+but you are my strength and my guide.<br>
+Happy Valentine’s Day ❤️
+</p>
+</section>
+
+<section class="end">
+<h1>Thank you for being my father.</h1>
+<p>I love you.</p>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
